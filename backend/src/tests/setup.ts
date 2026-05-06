@@ -1,0 +1,9 @@
+process.env.NODE_ENV = 'test';
+process.env.DATABASE_URL = 'postgresql://test:test@localhost:5432/diet_test';
+process.env.JWT_ACCESS_SECRET = 'test-access-secret-must-be-at-least-32-chars';
+process.env.JWT_REFRESH_SECRET = 'test-refresh-secret-must-be-at-least-32-chars';
+process.env.JWT_ACCESS_EXPIRES_IN = '15m';
+process.env.JWT_REFRESH_EXPIRES_IN = '7d';
+process.env.BCRYPT_ROUNDS = '4';
+process.env.CORS_ORIGIN = 'http://localhost:3000';
+process.env.PORT = '5001';
